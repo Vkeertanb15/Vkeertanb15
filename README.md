@@ -18,16 +18,23 @@ A property search tool that shows home buyers flood, air quality, safety and wat
 
 `Gemini` `OpenStreetMap` `Lovable`
 
-## Other team projects
+### [AI Agent Blast-Radius Scanner](https://github.com/DARKCODE7070/ai-agent---blast-radius-scanner)
 
-- **SafePlate AI:** a Chrome extension that flags likely food allergens on delivery menus and runs entirely on the user's device
-- **AI Agent Blast-Radius Scanner:** ranks the worst damage an AI agent could do if it were hijacked through prompt injection
+A team project that answers one question: if an AI agent were hijacked through prompt injection, what is the worst it could do? I built the command-line scanner, risk reports and tests, then the FastAPI web app.
+
+`Python` `NetworkX` `FastAPI` `MCP` · team of four
+
+### SafePlate AI
+
+A Chrome extension, built by a team of four, that flags likely food allergens on delivery menus and runs entirely on the user's device.
+
+`JavaScript` `Gemini Nano`
 
 ## Tools I use
 
 **Languages:** Python, Java, JavaScript, SQL, C<br>
 **AI:** LLM agents, tool calling, evaluation, scikit-learn, OpenCV, YOLOv8<br>
-**Tools:** pandas, NetworkX, Streamlit, Flask, Git
+**Tools:** FastAPI, Flask, pandas, NetworkX, Streamlit, Git
 
 ## Get in touch
 
